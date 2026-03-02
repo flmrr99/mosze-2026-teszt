@@ -23,5 +23,7 @@ int main()
     atlag /= N_ELEMENTS;
     std::cout << "Atlag: " << atlag << std::endl;
     delete[] b; //memóriafelszabadítás
+    std::cout << "Ez itt az exxxxtra sor!!!!" << std::endl; 
+
     return 0;
 }
